@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111126">
+<meta name="description" content="نئورا؛ ابزارهای هوشمند برای نوشتن، ایده‌پردازی و تولید محتوا.">
+<title>نئورا | دستیار هوشمند تو</title>
+<style>
+:root{--bg:#0e0e20;--panel:#17172e;--panel2:#20203c;--text:#f7f5ff;--muted:#b7b3d0;--purple:#9b87ff;--pink:#d5a5ff;--line:#343252}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#30265a 0,transparent 32%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.logo{font-size:27px;font-weight:900;letter-spacing:1px;color:#c3b6ff}.nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.hero{text-align:center;padding:65px 0 42px}.tag{display:inline-block;border:1px solid #554b82;background:#242044;color:#d7ccff;padding:5px 13px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.35;margin:20px 0 12px}.shine{background:linear-gradient(90deg,#a994ff,#e2b9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);max-width:620px;margin:0 auto 25px}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{border:0;border-radius:12px;padding:12px 20px;font-weight:bold;text-decoration:none;cursor:pointer;font-size:14px}.primary{background:linear-gradient(100deg,#8e78f5,#b18bff);color:#171329}.secondary{border:1px solid var(--line);color:var(--text);background:#1b1a33}
+.section-title{margin:36px 0 16px}.section-title h2{margin:0;font-size:23px}.section-title p{margin:4px 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:linear-gradient(145deg,#1c1b37,#15152b);border:1px solid var(--line);border-radius:18px;padding:20px;min-height:190px;display:flex;flex-direction:column}.ico{width:42px;height:42px;border-radius:13px;background:#302957;display:grid;place-items:center;font-size:21px}.card h3{margin:12px 0 4px;font-size:17px}.card p{margin:0 0 14px;color:var(--muted);font-size:13px;flex:1}.card button{align-self:flex-start;background:#302957;color:#e5ddff;border:1px solid #51457e;border-radius:10px;padding:8px 13px;cursor:pointer}
+.note{margin:24px 0;background:#17172e;border:1px solid var(--line);border-radius:16px;padding:17px;color:var(--muted);font-size:13px}.footer{text-align:center;color:#8884a7;padding:30px 0 38px;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#050510d9;z-index:5;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.dialog{width:min(560px,100%);background:#1a1933;border:1px solid #4a426f;border-radius:18px;padding:20px}.dialog-head{display:flex;justify-content:space-between;align-items:center}.dialog h3{margin:0}.close{background:none;border:0;color:white;font-size:25px;cursor:pointer}textarea,input{width:100%;margin:12px 0;padding:13px;border-radius:11px;border:1px solid #494367;background:#111126;color:white;font:inherit}textarea{min-height:115px;resize:vertical}.result{white-space:pre-wrap;background:#111126;border:1px solid #393454;border-radius:11px;padding:13px;min-height:55px;color:#e8e2ff;font-size:14px}.small{color:#aaa5c5;font-size:11px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding-top:45px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.card{min-height:160px}.nav{padding:16px 0}.hero{padding:38px 0 25px}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><div class="logo">NEORA ✦</div><a href="#tools">ابزارهای نئورا</a></header>
+<main class="wrap">
+<section class="hero">
+<span class="tag">دنیای ابزارهای هوشمند</span>
+<h1>ایده‌هات رو به <span class="shine">واقعیت</span> تبدیل کن</h1>
+<p class="sub">نئورا همراه تو برای نوشتن، ایده‌پردازی و ساخت محتوای بهتر است. ساده شروع کن و خلاقانه ادامه بده.</p>
+<div class="hero-actions"><a class="btn primary" href="#tools">شروع کن</a><a class="btn secondary" href="#about">درباره نئورا</a></div>
+</section>
+<section id="tools">
+<div class="section-title"><h2>ابزارهای نئورا</h2><p>یک ابزار را انتخاب کن و شروع کن.</p></div>
+<div class="grid">
+<article class="card"><div class="ico">✍️</div><h3>کپشن‌ساز</h3><p>برای پست و شبکه‌های اجتماعی کپشن پیشنهاد بگیر.</p><button onclick="openTool('caption')">استفاده از ابزار</button></article>
+<article class="card"><div class="ico">💡</div><h3>ایده‌پرداز</h3><p>برای محتوا، پروژه یا کسب‌وکار ایده‌های تازه پیدا کن.</p><button onclick="openTool('idea')">استفاده از ابزار</button></article>
+<article class="card"><div class="ico">🪄</div><h3>بیونویس</h3><p>یک معرفی کوتاه و جذاب برای پروفایلت بساز.</p><button onclick="openTool('bio')">استفاده از ابزار</button></article>
+<article class="card"><div class="ico">📧</div><h3>متن‌یار ایمیل</h3><p>برای نوشتن یک ایمیل مرتب و مؤدبانه کمک بگیر.</p><button onclick="openTool('email')">استفاده از ابزار</button></article>
+<article class="card"><div class="ico">🎯</div><h3>عنوان‌ساز</h3><p>برای نوشته یا ویدیویت چند عنوان پیشنهادی بساز.</p><button onclick="openTool('title')">استفاده از ابزار</button></article>
+<article class="card"><div class="ico">📝</div><h3>متن‌یار</h3><p>یک متن کوتاه را با لحن دلخواه بازنویسی کن.</p><button onclick="openTool('rewrite')">استفاده از ابزار</button></article>
+</div>
+</section>
+<section id="about" class="note"><strong style="color:#e7dfff">یک نکته مهم:</strong> این نسخه، نمونه اولیه و نمایشی نئوراست. ابزارها با الگوهای ساده داخل مرورگر کار می‌کنند و هنوز به یک سرویس هوش مصنوعی واقعی متصل نیستند. برای پاسخ‌های هوشمند واقعی باید بعداً یک API امن به سایت وصل کنیم.</section>
+</main>
+<footer class="wrap footer">NEORA © 2026 — ساخته‌شده برای ایده‌های بزرگ</footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeTool()"><div class="dialog"><div class="dialog-head"><h3 id="toolName">ابزار نئورا</h3><button class="close" onclick="closeTool()">×</button></div><p id="promptText" class="small">موضوع یا متن خودت را بنویس:</p><textarea id="userText" placeholder="اینجا بنویس..."></textarea><button class="btn primary" onclick="generate()">ساخت پیشنهاد</button><h4>پیشنهاد نئورا</h4><div class="result" id="result">خروجی اینجا نمایش داده می‌شود.</div><p class="small">این خروجی نمونه و مبتنی بر الگو است؛ هنوز از مدل هوش مصنوعی آنلاین استفاده نمی‌کند.</p></div></div>
+<script>
+let current='';
+const names={caption:'کپشن‌ساز',idea:'ایده‌پرداز',bio:'بیونویس',email:'متن‌یار ایمیل',title:'عنوان‌ساز',rewrite:'متن‌یار'};
+function openTool(type){current=type;document.getElementById('toolName').textContent=names[type];document.getElementById('userText').value='';document.getElementById('result').textContent='خروجی اینجا نمایش داده می‌شود.';document.getElementById('modal').classList.add('show')}
+function closeTool(){document.getElementById('modal').classList.remove('show')}
+function generate(){let v=document.getElementById('userText').value.trim();if(!v){document.getElementById('result').textContent='لطفاً اول موضوع یا متن خودت را بنویس.';return}
+let out='';
+if(current==='caption')out=`✨ ${v}\n\nهر روز فرصتی تازه برای درخشیدن است.\n\n#ایده #انگیزه #نئورا`;
+if(current==='idea')out=`چند ایده برای «${v}»:\n۱. یک راهنمای ساده و کاربردی بساز.\n۲. سه اشتباه رایج این موضوع را معرفی کن.\n۳. یک تجربه یا داستان کوتاه مرتبط تعریف کن.\n۴. یک پرسش و پاسخ جذاب آماده کن.`;
+if(current==='bio')out=`🌟 علاقه‌مند به ${v}\n🚀 در مسیر یادگیری و رشد\n✨ هر روز، یک قدم بهتر`;
+if(current==='email')out=`موضوع: ${v}\n\nسلام وقت بخیر،\n\nدر رابطه با ${v} پیام می‌دهم. ممنون می‌شوم در فرصت مناسب راهنمایی بفرمایید.\n\nبا احترام`;
+if(current==='title')out=`۵ عنوان پیشنهادی درباره «${v}»:\n۱. هر چیزی که باید درباره ${v} بدانید\n۲. راهنمای ساده ${v} برای شروع\n۳. ۵ نکته مهم درباره ${v}\n۴. چطور در ${v} بهتر شویم؟\n۵. از کجا ${v} را شروع کنیم؟`;
+if(current==='rewrite')out=`نسخه پیشنهادی:\n${v}\n\nبرای بازنویسی دقیق‌تر، در نسخه‌های بعدی می‌توانیم انتخاب لحن و اتصال به هوش مصنوعی واقعی را اضافه کنیم.`;
+document.getElementById('result').textContent=out}
+</script>
+</body></html>
